@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    max-width: 1350px;
+    margin: auto;
+}
+
+
+
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* Sheard style */
+
+
+
+/* main style */
+
+#nav-parant{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px auto;
+}
+
+.btn button{
+    color: #006A50;
+    padding: 15px 30px;
+    border: 1px solid #006A50;
+    border-radius: 5px;
+    background-color: white;
+
+}
+
+.btn button a{
+    font-size: 18px;
+    font-weight: 600;
+    color: #006A50;
+    text-decoration: none;
+}
+
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #C6E4D6;
+    gap: 64px;
+    border-radius: 24px;
+    padding: 80px 100px;
+    margin-top: 20px;
+}
+
+.hero-text p{
+    font-size: 24px;
+    font-weight: 500;
+    color: #0e0e0e77;
+    margin-bottom: 16px;
+}
+
+.hero-text h1{
+    font-size: 56px;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 24px;
+}
+.hero-text button{
+    padding: 17px 34px;
+    color: #FFFFFF;
+    background-color: #006A50;
+    border-radius: 8px;
+    border: none;
+}
+
+
+/* Pillars */
+
+.Pillars {
+    margin: 80px auto;
+}
+
+.Pillars .Pillars-titel , .Vision h1{
+    font-size: 40px;
+    font-weight: 700;
+    color:#0E0E0E;
+}
+
+.Pillars .Pillars-card{
+    display: flex;
+    gap: 24px;
+}
+
+.Pillars .Pillars-card .card{
+    background-color: #FFFFFF;
+    border: 1px solid #0e0e0e1a;
+    border-radius: 16px;
+    padding: 24px 24px;
+    margin-top: 32px;
+}
+
+/* Vision */
+
+.Vision p{
+    font-size: 16px;
+    color: #0e0e0ea6;
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.Vision .Vision-card{
+    display: flex; 
+    gap: 24px;
+}
+
+
+.Vision .Vision-card .vcard{
+    padding: 32px;
+    background-color: #548ff534;
+    border-radius: 16px;
+}
+.Vision .Vision-card .vcard:nth-child(2){
+    background-color: #C6E4D6;
+}
+.Vision .Vision-card .vcard:nth-child(3){
+    background-color: #F7EBCF;
+}
+
+
+
+.Vision .Vision-card .vcard h3{
+    font-size: 20px;
+    margin-top: 32px;
+    margin-bottom: 12px;
+    color: #0E0E0E;
+
+}
+
+.Vision .Vision-card .vcard p{
+    font-size: 16px;
+    line-height: 24px;
+    color: #0e0e0e8c;
+    margin-bottom: 24px;
+}
+
+.Vision .Vision-card .vcard button{
+    padding: 11px 20px;
+    color: #FFFFFF;
+    background-color: #5490F5;
+    border: none;
+    border-radius: 8px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+.Vision .Vision-card .vcard .vbtn2{
+    background-color: #09A15C;
+}
+.Vision .Vision-card .vcard .vbtn3{
+    background-color: #FFC239;
+}
+
+
+.quot{
+    padding-left:24px;
+    padding-right:24px;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #0e0e0e21;
+    margin-top: 32px;
+    margin-bottom: 80px;
+    position: relative;
+}
+.quot .quot-text{
+    font-size: 16px;
+    color: #0e0e0e9f;
+    line-height: 24px;
+}
+.quot h2{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+
+.quot .qout-img{
+    position:absolute;
+    top: 0;
+    left: 0;
+}
