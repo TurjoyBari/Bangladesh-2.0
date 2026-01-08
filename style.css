@@ -7,6 +7,7 @@
 body{
     max-width: 1350px;
     margin: auto;
+    background-color: #F1F1F3;
 }
 
 
@@ -18,7 +19,11 @@ body{
 
 /* Sheard style */
 
-
+.Pillars .Pillars-titel , .Vision h1 , .Opinion h1{
+    font-size: 40px;
+    font-weight: 700;
+    color:#0E0E0E;
+}
 
 /* main style */
 
@@ -85,11 +90,7 @@ body{
     margin: 80px auto;
 }
 
-.Pillars .Pillars-titel , .Vision h1{
-    font-size: 40px;
-    font-weight: 700;
-    color:#0E0E0E;
-}
+
 
 .Pillars .Pillars-card{
     display: flex;
@@ -109,8 +110,8 @@ body{
 .Vision p{
     font-size: 16px;
     color: #0e0e0ea6;
-    margin-top: 32px;
-    margin-bottom: 24px;
+    /* margin-top: 32px; */
+    margin-bottom: 48px;
 }
 
 .Vision .Vision-card{
@@ -148,7 +149,7 @@ body{
     margin-bottom: 24px;
 }
 
-.Vision .Vision-card .vcard button{
+.Vision .Vision-card .vcard button,.recent-news-btn{
     padding: 11px 20px;
     color: #FFFFFF;
     background-color: #5490F5;
@@ -166,8 +167,8 @@ body{
 
 
 .quot{
-    padding-left:24px;
-    padding-right:24px;
+    padding: 40px 24px;
+
     border-radius: 16px;
     background-color: #FFFFFF;
     border: 1px solid #0e0e0e21;
@@ -179,6 +180,7 @@ body{
     font-size: 16px;
     color: #0e0e0e9f;
     line-height: 24px;
+
 }
 .quot h2{
     font-size: 20px;
@@ -190,4 +192,78 @@ body{
     position:absolute;
     top: 0;
     left: 0;
+}
+
+.Opinion-table{
+    padding: 32px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    margin-top: 24px;
+    margin-bottom: 80px;
+}
+
+.Opinion-table table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.Opinion-table thead{
+    padding: 24px;
+    background-color: #C6E4D6;
+}
+
+.Opinion-table th ,td{
+    border: 1px solid #ddd;
+    padding: 18px;
+}
+.Opinion-table th{
+    text-align: left;
+}
+.right{
+    text-align: center;
+    width: 250px;
+}
+.Opinion-table select{
+    padding: 10px 14px;
+    border-radius: 4px;
+    background-color: #C6E4D6;
+}
+
+.recent-news-titel{
+    margin-bottom: 24px;
+}
+
+.recent-news p {
+    font-size: 16px;
+    line-height: 24px;
+    color: #0e0e0ebb;
+    
+}
+
+.recent-news-card{
+    padding: 48px;
+    border-radius: 24px;
+    background-color: #FFFFFF;
+    display: flex;
+    margin-bottom: 12px;
+    gap: 32px;
+}
+.recent-news-card img{
+    border-radius: 24px;
+}
+
+.recent-news-text h2,img,p{
+    margin-bottom: 12px;
+}
+
+.recent-news-text h2{
+    font-size: 32px;
+    color: #0e0e0ed3;
+}
+.recent-news-text p .date{
+    padding-right: 12px;
+}
+
+.recent-news-card-2{
+    flex-direction: row-reverse;
 }
